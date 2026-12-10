@@ -134,3 +134,7 @@ On the hub: `docker rm -f claude-bridge`, then delete `~/.local/share/claude-bri
 ## Credits
 
 The hub is [Claude-Bridge](https://github.com/constripacity/claude-bridge) by constripacity, MIT licensed, used unmodified. This repo only adds the Claude Code hooks, the command line and the installer.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
